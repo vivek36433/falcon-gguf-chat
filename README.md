@@ -34,7 +34,7 @@ USE_GPU = False
 ## Run
 
 ```bash
-streamlit run app.py
+streamlit run main.py
 ```
 
 Open: [http://localhost:8501](http://localhost:8501)
@@ -51,3 +51,4 @@ Open: [http://localhost:8501](http://localhost:8501)
 ---
 
 Runs fully local. No API key required.
+
